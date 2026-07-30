@@ -1,0 +1,25 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: latest
+      - run: bun install
+      - name: typecheck
+        run: bun x tsc --noEmit
+      - name: property tests (convergence + zero-leak + offline)
+        run: bun test
+      - name: demo bundle builds
+        run: bun run build:demo
+      - name: sync-latency bench (smoke)
+        run: N=50 bun run bench/latency.ts
+      - name: reconnect-storm bench (smoke)
+        run: CLIENTS=25 BURST=20 bun run bench/storm.ts

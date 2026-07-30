@@ -1,0 +1,13 @@
+{
+  "schedules": 400,
+  "converged": 400,
+  "clientReplicasChecked": 1422,
+  "totals": {
+    "mutations": 22451,
+    "pulls": 8993,
+    "pushes": 6140,
+    "offlineToggles": 3321,
+    "permChanges": 1993,
+    "adversarial": 0
+  }
+}

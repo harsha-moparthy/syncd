@@ -1,0 +1,19 @@
+{
+  "name": "syncd",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "bun test",
+    "serve": "bun run server/main.ts",
+    "build:demo": "bun build demo/kanban/app.ts --outdir demo/kanban/dist --target browser && cp demo/kanban/index.html demo/kanban/dist/",
+    "bench:latency": "bun run bench/latency.ts",
+    "bench:storm": "bun run bench/storm.ts"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0",
+    "@types/node": "^22.0.0",
+    "bun-types": "^1.1.0"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "n": 300,
+  "transport": "HTTP push + SSE poke + pull, localhost",
+  "p50_ms": 10.63,
+  "p95_ms": 18.37,
+  "p99_ms": 29.08,
+  "max_ms": 47.25
+}

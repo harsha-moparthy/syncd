@@ -1,0 +1,14 @@
+{
+  "schedules": 300,
+  "pullsAudited": 4400,
+  "putsAudited": 11144,
+  "leaks": 0,
+  "totals": {
+    "mutations": 19409,
+    "pulls": 5319,
+    "pushes": 5468,
+    "offlineToggles": 2930,
+    "permChanges": 1655,
+    "adversarial": 2567
+  }
+}

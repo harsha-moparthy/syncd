@@ -1,0 +1,38 @@
+[
+  {
+    "config": "naive (no coalescing, no limit, no jitter)",
+    "clients": 100,
+    "burstMutations": 60,
+    "writeBurst": {
+      "burstToAllConverged_ms": 1315,
+      "lastMutationToAllConverged_ms": 71,
+      "pokesSent": 3232,
+      "pullsServed": 2272,
+      "pulls429": 0
+    },
+    "reconnectStorm": {
+      "reconnectToAllConverged_ms": 113,
+      "pullsServed": 100,
+      "pokesSent": 0,
+      "pulls429": 0
+    }
+  },
+  {
+    "config": "protected (25ms coalesce + token bucket + jitter)",
+    "clients": 100,
+    "burstMutations": 60,
+    "writeBurst": {
+      "burstToAllConverged_ms": 765,
+      "lastMutationToAllConverged_ms": 549,
+      "pokesSent": 707,
+      "pullsServed": 510,
+      "pulls429": 1
+    },
+    "reconnectStorm": {
+      "reconnectToAllConverged_ms": 140,
+      "pullsServed": 105,
+      "pokesSent": 0,
+      "pulls429": 0
+    }
+  }
+]
